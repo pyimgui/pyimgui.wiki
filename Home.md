@@ -8,7 +8,7 @@
 * more usage examples
 * revisisted integrations
 * integration for GLUT
-* fully working sdis or ~~wheel for linux (if already possible)~~
+* fully working sdist or ~~wheel for linux (if already possible)~~
 * ~~working build pipeline on travis and appveyor~~
 
 # Less important todos:
